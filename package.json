@@ -1,0 +1,30 @@
+{
+  "name": "atm-simulator",
+  "version": "1.0.0",
+  "description": "A simple ATM simulation project.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "test": "jest"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/jest": "^27.0.2",
+    "@types/node": "^16.18.0",
+    "jest": "^27.0.6",
+    "ts-jest": "^27.0.3",
+    "typescript": "^4.5.4"
+  },
+  "keywords": [
+    "ATM",
+    "simulation",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC"
+}
